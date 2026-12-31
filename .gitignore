@@ -1,0 +1,10 @@
+build/
+obj_dir/
+*.vcd
+*.fst
+*.vvp
+*.json
+*.fasm
+*.frames
+*.bit
+.DS_Store
